@@ -1,0 +1,13 @@
+[project]
+name = "hmi-qa"
+version = "0.1.0"
+description = "Vision-based QA for coffee machine HMI screens using OpenAI and Gemini VLMs"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph",
+    "langchain-core",
+    "langchain-openai",
+    "langchain-google-genai",
+    "pydantic>=2.0",
+    "python-dotenv",
+]

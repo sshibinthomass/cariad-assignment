@@ -1,0 +1,91 @@
+{
+  "image_id": "D",
+  "image_file": "PXL_20260226_135608433.jpg",
+  "openai_analysis": {
+    "screen_type": "beverage_menu_with_popup",
+    "beverages": [
+      {
+        "name": "Coffee",
+        "original_name": "Kaffee",
+        "price_eur": 0.01,
+        "available": true
+      },
+      {
+        "name": "Espresso",
+        "original_name": "Espresso",
+        "price_eur": 0.01,
+        "available": true
+      },
+      {
+        "name": "Cappuccino Milk Sweet",
+        "original_name": "Cappuccino Milchp.S��",
+        "price_eur": 0.01,
+        "available": true
+      },
+      {
+        "name": "Cappuccino Milk Natural",
+        "original_name": "Cappuccino Milchp.Natur",
+        "price_eur": 0.01,
+        "available": true
+      },
+      {
+        "name": "Latte Macchiato Milk Sweet",
+        "original_name": "LatteMacchiato Milchp.S��",
+        "price_eur": 0.01,
+        "available": true
+      },
+      {
+        "name": "Latte Macchiato Milk Natural",
+        "original_name": "LatteMacchiato Milchp.Natur",
+        "price_eur": 0.01,
+        "available": true
+      },
+      {
+        "name": "Chocciato Milk Sweet",
+        "original_name": "Chocciato Milchp.S��",
+        "price_eur": 0.01,
+        "available": true
+      },
+      {
+        "name": "Chocciato Milk Natural",
+        "original_name": "Chocciato Milchp.Natur",
+        "price_eur": 0.01,
+        "available": true
+      },
+      {
+        "name": "Hot Water",
+        "original_name": "Hei�wasser",
+        "price_eur": 0.01,
+        "available": true
+      }
+    ],
+    "warnings": [],
+    "popup": {
+      "original_text": "Wassertank fast leer. Bitte auff�llen!",
+      "translated_text": "Water tank almost empty. Please refill!",
+      "buttons": ["OK"]
+    },
+    "user_actions": [
+      "Select Kaffee",
+      "Select Espresso",
+      "Select Cappuccino Milchp.S��",
+      "Select Cappuccino Milchp.Natur",
+      "Select LatteMacchiato Milchp.S��",
+      "Select LatteMacchiato Milchp.Natur",
+      "Select Chocciato Milchp.S��",
+      "Select Chocciato Milchp.Natur",
+      "Select Hei�wasser",
+      "Press OK"
+    ],
+    "navigation_elements": ["Weitere Getr�nke"],
+    "status_bar": {
+      "balance": "0.00 EUR",
+      "language": "German",
+      "brand": "Sielaff",
+      "other": ""
+    },
+    "image_quality_notes": ["Reflection on screen causing partial glare"]
+  },
+  "error": null,
+  "generated_at": "2026-02-27T11:44:01.898123Z"
+}

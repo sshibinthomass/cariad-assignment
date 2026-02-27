@@ -1,0 +1,77 @@
+{
+  "image_id": "A",
+  "image_file": "PXL_20260226_135648215.jpg",
+  "openai_analysis": {
+    "screen_type": "beverage_menu",
+    "beverages": [
+      {
+        "name": "Not available",
+        "original_name": "Nicht verfügbar",
+        "price_eur": null,
+        "available": false
+      },
+      {
+        "name": "Espresso",
+        "original_name": "Espresso",
+        "price_eur": 0.01,
+        "available": true
+      },
+      {
+        "name": "Not available",
+        "original_name": "Nicht verfügbar",
+        "price_eur": null,
+        "available": false
+      },
+      {
+        "name": "Not available",
+        "original_name": "Nicht verfügbar",
+        "price_eur": null,
+        "available": false
+      },
+      {
+        "name": "Not available",
+        "original_name": "Nicht verfügbar",
+        "price_eur": null,
+        "available": false
+      },
+      {
+        "name": "Not available",
+        "original_name": "Nicht verfügbar",
+        "price_eur": null,
+        "available": false
+      },
+      {
+        "name": "Not available",
+        "original_name": "Nicht verfügbar",
+        "price_eur": null,
+        "available": false
+      },
+      {
+        "name": "Not available",
+        "original_name": "Nicht verfügbar",
+        "price_eur": null,
+        "available": false
+      }
+    ],
+    "warnings": [],
+    "popup": null,
+    "user_actions": [
+      "Select Espresso",
+      "Navigate to Weitere Getränke"
+    ],
+    "navigation_elements": [
+      "Weitere Getränke"
+    ],
+    "status_bar": {
+      "balance": "0.00 EUR",
+      "language": "German",
+      "brand": "Schaerer",
+      "other": ""
+    },
+    "image_quality_notes": [
+      "Reflection on the screen causing partial glare"
+    ]
+  },
+  "error": null,
+  "generated_at": "2026-02-27T11:43:20.223465Z"
+}

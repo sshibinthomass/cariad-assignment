@@ -1,0 +1,303 @@
+{
+  "generated_at": "2026-02-27T11:44:01.898962Z",
+  "results": {
+    "A": {
+      "image_id": "A",
+      "image_file": "PXL_20260226_135648215.jpg",
+      "openai_analysis": {
+        "screen_type": "beverage_menu",
+        "beverages": [
+          {
+            "name": "Not available",
+            "original_name": "Nicht verfügbar",
+            "price_eur": null,
+            "available": false
+          },
+          {
+            "name": "Espresso",
+            "original_name": "Espresso",
+            "price_eur": 0.01,
+            "available": true
+          },
+          {
+            "name": "Not available",
+            "original_name": "Nicht verfügbar",
+            "price_eur": null,
+            "available": false
+          },
+          {
+            "name": "Not available",
+            "original_name": "Nicht verfügbar",
+            "price_eur": null,
+            "available": false
+          },
+          {
+            "name": "Not available",
+            "original_name": "Nicht verfügbar",
+            "price_eur": null,
+            "available": false
+          },
+          {
+            "name": "Not available",
+            "original_name": "Nicht verfügbar",
+            "price_eur": null,
+            "available": false
+          },
+          {
+            "name": "Not available",
+            "original_name": "Nicht verfügbar",
+            "price_eur": null,
+            "available": false
+          },
+          {
+            "name": "Not available",
+            "original_name": "Nicht verfügbar",
+            "price_eur": null,
+            "available": false
+          }
+        ],
+        "warnings": [],
+        "popup": null,
+        "user_actions": [
+          "Select Espresso",
+          "Navigate to Weitere Getränke"
+        ],
+        "navigation_elements": [
+          "Weitere Getränke"
+        ],
+        "status_bar": {
+          "balance": "0.00 EUR",
+          "language": "German",
+          "brand": "Schaerer",
+          "other": ""
+        },
+        "image_quality_notes": [
+          "Reflection on the screen causing partial glare"
+        ]
+      },
+      "error": null,
+      "generated_at": "2026-02-27T11:43:20.223465Z"
+    },
+    "B": {
+      "image_id": "B",
+      "image_file": "PXL_20260226_135759187.jpg",
+      "openai_analysis": {
+        "screen_type": "beverage_menu",
+        "beverages": [
+          {
+            "name": "Coffee",
+            "original_name": "Kaffee",
+            "price_eur": 0.01,
+            "available": true
+          },
+          {
+            "name": "Espresso",
+            "original_name": "Espresso",
+            "price_eur": 0.01,
+            "available": true
+          },
+          {
+            "name": "Cappuccino with milk, sweet",
+            "original_name": "Cappuccino Milchp. süß",
+            "price_eur": 0.01,
+            "available": true
+          },
+          {
+            "name": "Cappuccino with milk, natural",
+            "original_name": "Cappuccino Milchp. natur",
+            "price_eur": 0.01,
+            "available": true
+          },
+          {
+            "name": "Latte Macchiato with milk, sweet",
+            "original_name": "Latte Macchiato Milchp. süß",
+            "price_eur": 0.01,
+            "available": true
+          },
+          {
+            "name": "Latte Macchiato with milk, natural",
+            "original_name": "Latte Macchiato Milchp. natur",
+            "price_eur": 0.01,
+            "available": true
+          },
+          {
+            "name": "Chocciatto with milk, sweet",
+            "original_name": "Chocciatto Milchp. süß",
+            "price_eur": 0.01,
+            "available": true
+          },
+          {
+            "name": "Chocciatto with milk, natural",
+            "original_name": "Chocciatto Milchp. natur",
+            "price_eur": 0.01,
+            "available": true
+          },
+          {
+            "name": "Hot Water",
+            "original_name": "Heißes Wasser",
+            "price_eur": 0.01,
+            "available": true
+          }
+        ],
+        "warnings": [],
+        "popup": null,
+        "user_actions": [
+          "Select Kaffee",
+          "Select Espresso",
+          "Select Cappuccino Milchp. süß",
+          "Select Cappuccino Milchp. natur",
+          "Select Latte Macchiato Milchp. süß",
+          "Select Latte Macchiato Milchp. natur",
+          "Select Chocciatto Milchp. süß",
+          "Select Chocciatto Milchp. natur",
+          "Select Heißes Wasser"
+        ],
+        "navigation_elements": [
+          "weitere Getränke",
+          "settings icon"
+        ],
+        "status_bar": {
+          "balance": "0.00 EUR",
+          "language": "German",
+          "brand": "Sielaff",
+          "other": ""
+        },
+        "image_quality_notes": []
+      },
+      "error": null,
+      "generated_at": "2026-02-27T11:43:38.642934Z"
+    },
+    "C": {
+      "image_id": "C",
+      "image_file": "PXL_20260226_135626385.jpg",
+      "openai_analysis": {
+        "screen_type": "warning_screen",
+        "beverages": [],
+        "warnings": [
+          {
+            "warning_id": "water_tank_low",
+            "severity": "warning",
+            "original_message": "1/1 Warnung: Wassertank fast leer",
+            "translated_message": "1/1 Warning: Water tank almost empty",
+            "recommended_action": "Please check the water tank and refill it."
+          }
+        ],
+        "popup": null,
+        "user_actions": [
+          "Press OK"
+        ],
+        "navigation_elements": [
+          "OK"
+        ],
+        "status_bar": {
+          "balance": "",
+          "language": "German",
+          "brand": "",
+          "other": ""
+        },
+        "image_quality_notes": [
+          "Reflection on the screen"
+        ]
+      },
+      "error": null,
+      "generated_at": "2026-02-27T11:43:45.104878Z"
+    },
+    "D": {
+      "image_id": "D",
+      "image_file": "PXL_20260226_135608433.jpg",
+      "openai_analysis": {
+        "screen_type": "beverage_menu_with_popup",
+        "beverages": [
+          {
+            "name": "Coffee",
+            "original_name": "Kaffee",
+            "price_eur": 0.01,
+            "available": true
+          },
+          {
+            "name": "Espresso",
+            "original_name": "Espresso",
+            "price_eur": 0.01,
+            "available": true
+          },
+          {
+            "name": "Cappuccino Milk Sweet",
+            "original_name": "Cappuccino Milchp.Süß",
+            "price_eur": 0.01,
+            "available": true
+          },
+          {
+            "name": "Cappuccino Milk Natural",
+            "original_name": "Cappuccino Milchp.Natur",
+            "price_eur": 0.01,
+            "available": true
+          },
+          {
+            "name": "Latte Macchiato Milk Sweet",
+            "original_name": "LatteMacchiato Milchp.Süß",
+            "price_eur": 0.01,
+            "available": true
+          },
+          {
+            "name": "Latte Macchiato Milk Natural",
+            "original_name": "LatteMacchiato Milchp.Natur",
+            "price_eur": 0.01,
+            "available": true
+          },
+          {
+            "name": "Chocciato Milk Sweet",
+            "original_name": "Chocciato Milchp.Süß",
+            "price_eur": 0.01,
+            "available": true
+          },
+          {
+            "name": "Chocciato Milk Natural",
+            "original_name": "Chocciato Milchp.Natur",
+            "price_eur": 0.01,
+            "available": true
+          },
+          {
+            "name": "Hot Water",
+            "original_name": "Heißwasser",
+            "price_eur": 0.01,
+            "available": true
+          }
+        ],
+        "warnings": [],
+        "popup": {
+          "original_text": "Wassertank fast leer. Bitte auffüllen!",
+          "translated_text": "Water tank almost empty. Please refill!",
+          "buttons": [
+            "OK"
+          ]
+        },
+        "user_actions": [
+          "Select Kaffee",
+          "Select Espresso",
+          "Select Cappuccino Milchp.Süß",
+          "Select Cappuccino Milchp.Natur",
+          "Select LatteMacchiato Milchp.Süß",
+          "Select LatteMacchiato Milchp.Natur",
+          "Select Chocciato Milchp.Süß",
+          "Select Chocciato Milchp.Natur",
+          "Select Heißwasser",
+          "Press OK"
+        ],
+        "navigation_elements": [
+          "Weitere Getränke"
+        ],
+        "status_bar": {
+          "balance": "0.00 EUR",
+          "language": "German",
+          "brand": "Sielaff",
+          "other": ""
+        },
+        "image_quality_notes": [
+          "Reflection on screen causing partial glare"
+        ]
+      },
+      "error": null,
+      "generated_at": "2026-02-27T11:44:01.898123Z"
+    }
+  }
+}

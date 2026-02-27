@@ -1,0 +1,89 @@
+{
+  "image_id": "B",
+  "image_file": "PXL_20260226_135759187.jpg",
+  "openai_analysis": {
+    "screen_type": "beverage_menu",
+    "beverages": [
+      {
+        "name": "Coffee",
+        "original_name": "Kaffee",
+        "price_eur": 0.01,
+        "available": true
+      },
+      {
+        "name": "Espresso",
+        "original_name": "Espresso",
+        "price_eur": 0.01,
+        "available": true
+      },
+      {
+        "name": "Cappuccino with milk, sweet",
+        "original_name": "Cappuccino Milchp. süß",
+        "price_eur": 0.01,
+        "available": true
+      },
+      {
+        "name": "Cappuccino with milk, natural",
+        "original_name": "Cappuccino Milchp. natur",
+        "price_eur": 0.01,
+        "available": true
+      },
+      {
+        "name": "Latte Macchiato with milk, sweet",
+        "original_name": "Latte Macchiato Milchp. süß",
+        "price_eur": 0.01,
+        "available": true
+      },
+      {
+        "name": "Latte Macchiato with milk, natural",
+        "original_name": "Latte Macchiato Milchp. natur",
+        "price_eur": 0.01,
+        "available": true
+      },
+      {
+        "name": "Chocciatto with milk, sweet",
+        "original_name": "Chocciatto Milchp. süß",
+        "price_eur": 0.01,
+        "available": true
+      },
+      {
+        "name": "Chocciatto with milk, natural",
+        "original_name": "Chocciatto Milchp. natur",
+        "price_eur": 0.01,
+        "available": true
+      },
+      {
+        "name": "Hot Water",
+        "original_name": "Heißes Wasser",
+        "price_eur": 0.01,
+        "available": true
+      }
+    ],
+    "warnings": [],
+    "popup": null,
+    "user_actions": [
+      "Select Kaffee",
+      "Select Espresso",
+      "Select Cappuccino Milchp. süß",
+      "Select Cappuccino Milchp. natur",
+      "Select Latte Macchiato Milchp. süß",
+      "Select Latte Macchiato Milchp. natur",
+      "Select Chocciatto Milchp. süß",
+      "Select Chocciatto Milchp. natur",
+      "Select Heißes Wasser"
+    ],
+    "navigation_elements": [
+      "weitere Getränke",
+      "settings icon"
+    ],
+    "status_bar": {
+      "balance": "0.00 EUR",
+      "language": "German",
+      "brand": "Sielaff",
+      "other": ""
+    },
+    "image_quality_notes": []
+  },
+  "error": null,
+  "generated_at": "2026-02-27T11:43:38.642934Z"
+}

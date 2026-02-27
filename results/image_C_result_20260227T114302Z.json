@@ -1,0 +1,35 @@
+{
+  "image_id": "C",
+  "image_file": "PXL_20260226_135626385.jpg",
+  "openai_analysis": {
+    "screen_type": "warning_screen",
+    "beverages": [],
+    "warnings": [
+      {
+        "warning_id": "water_tank_low",
+        "severity": "warning",
+        "original_message": "1/1 Warnung: Wassertank fast leer",
+        "translated_message": "1/1 Warning: Water tank almost empty",
+        "recommended_action": "Please check the water tank and refill it."
+      }
+    ],
+    "popup": null,
+    "user_actions": [
+      "Press OK"
+    ],
+    "navigation_elements": [
+      "OK"
+    ],
+    "status_bar": {
+      "balance": "",
+      "language": "German",
+      "brand": "",
+      "other": ""
+    },
+    "image_quality_notes": [
+      "Reflection on the screen"
+    ]
+  },
+  "error": null,
+  "generated_at": "2026-02-27T11:43:45.104878Z"
+}
